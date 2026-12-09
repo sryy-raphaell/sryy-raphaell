@@ -2,28 +2,18 @@
 
 
 
-<table>
-  <tr>
-    <td width="260" align="center" valign="middle">
-      <img src="./angelina-ico.png" alt="Angelina" width="240" />
-    </td>
-    <td valign="middle">
-<pre>
-sryy-raphaell@rhodes-island
----------------------------
-Operator : Angelina (Ajimu)
-Faction  : Rhodes Island
-Class    : Supporter
-Status   : Online
-Alias    : SyRa-Alterisha
+<img align="left" src="./angelina-ico.png" alt="Angelina" width="210" />
 
-Archive  : Operator // Ajimu
+> **`sryy-raphaell@rhodes-island`**<br>
+> `Operator : Angelina (Ajimu)`<br>
+> `Faction  : Rhodes Island`<br>
+> `Class    : Supporter`<br>
+> `Status   : Online`<br>
+> `Alias    : SyRa-Alterisha`<br>
+> `Archive  : Operator // Ajimu`<br>
+> `███ ███ ███ ███ ███ ███ ███ ███`
 
-███ ███ ███ ███ ███ ███ ███ ███
-</pre>
-    </td>
-  </tr>
-</table>
+<br clear="left"/>
 
 
 
