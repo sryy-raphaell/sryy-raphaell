@@ -4,6 +4,7 @@
 <img align="left" src="./angelina-ico.png" alt="Angelina" width="210" />
 
 > **`sryy-raphaell@rhodes-island`**<br>
+> ---------------------------<br>
 > `Operator : Angelina (Ajimu)`<br>
 > `Faction  : Rhodes Island`<br>
 > `Class    : Supporter`<br>
