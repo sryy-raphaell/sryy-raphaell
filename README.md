@@ -3,21 +3,20 @@
 
 <img align="left" src="./angelina-ico.png" alt="Angelina" width="210" />
 
-> **`sryy-raphaell@rhodes-island`**<br>
+> <samp>
+> <b>sryy-raphaell@rhodes-island</b><br>
 > ---------------------------<br>
-> `Operator : Angelina (Ajimu)`<br>
-> `Faction  : Rhodes Island`<br>
-> `Class    : Supporter`<br>
-> `Status   : Online`<br>
-> `Alias    : SyRa-Alterisha`<br>
-> `Archive  : Operator // Ajimu`<br>
-> `███ ███ ███ ███ ███ ███ ███ ███`
+> <b>Operator</b> : Angelina (Ajimu)<br>
+> <b>Faction</b>&nbsp; : Rhodes Island<br>
+> <b>Class</b>&nbsp;&nbsp;&nbsp; : Supporter<br>
+> <b>Status</b>&nbsp;&nbsp; : Online<br>
+> <b>Alias</b>&nbsp;&nbsp;&nbsp; : SyRa-Alterisha<br>
+> <b>Archive</b>&nbsp; : Operator // Ajimu<br>
+> ███ ███ ███ ███ ███ ███ ███ ███
+> </samp>
 
 <br clear="left"/>
 
-> **`[ ADDITIONAL LOGS // SYSTEM ]`**<br>
-> `Angelina Ajimu`<br>
-> `Gilberta`
 
 
 
