@@ -1,7 +1,7 @@
 ![Banner](./AjimuAngelina.jpeg)
 
 
-<img align="left" src="./angelina-h=.png" alt="Angelina" width="210" />
+<img align="left" src="./angelina-ico.png" alt="Angelina" width="210" />
 
 > **`sryy-raphaell@rhodes-island`**<br>
 > `Operator : Angelina (Ajimu)`<br>
