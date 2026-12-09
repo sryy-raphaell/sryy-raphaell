@@ -4,13 +4,13 @@
 
 <img align="left" src="./angelina-ico.png" alt="Angelina" width="210" />
 
-> **sryy-raphaell@rhodes-island**<br>
-> Operator : Angelina (Ajimu)<br>
-> Faction  : Rhodes Island<br>
-> Class    : Supporter<br>
-> Status   : Online<br>
-> Alias    : SyRa-Alterisha<br>
-> Archive  : SyRa - Operator<br>
+> `**sryy-raphaell@rhodes-island**`<br>
+> `Operator` : Angelina (Ajimu)<br>
+> `Faction`  : Rhodes Island<br>
+> `Class`    : Supporter<br>
+> `Status`   : Online<br>
+> `Alias`    : SyRa-Alterisha<br>
+> `Archive`  : SyRa - Operator<br>
 > ███ ███ ███ ███ ███ ███ ███ ███`
 
 <br clear="left"/>
