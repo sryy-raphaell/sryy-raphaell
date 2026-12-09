@@ -1,5 +1,4 @@
-## Hi there 👋
-
+![Banner](./AjimuAngelina.jpeg)
 <!--
 **sryy-raphaell/sryy-raphaell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
